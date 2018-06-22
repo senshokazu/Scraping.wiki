@@ -15,8 +15,13 @@ docker pull python:3.6
 ```
 #イメージファイル作成
 docker build -t イメージ名 .
+```
 
-#コンテナ作成・起動
+## Step3 コンテナ作成・起動
+
+コンテナを作成＆起動するためのコマンド
+
+```
 docker run -i -t イメージ名 /bin/bash
 ```
 
