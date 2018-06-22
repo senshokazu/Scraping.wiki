@@ -16,8 +16,19 @@ docker pull python:3.6
 #イメージファイル作成
 docker build -t イメージ名 .
 
-#コンテナ作成
+#コンテナ作成・起動
 docker run -i -t イメージ名 /bin/bash
+```
+
+
+h3 ※一度作成したコンテナに入るためのコマンド
+
+```
+#docker ps でコンテナが起動しているか確認。 起動してなかった場合以下のコマンドを実行する
+docker start コンテナID
+
+#コンテナ入る
+docker exec -it コンテナID /bin/bash
 ```
 
 
