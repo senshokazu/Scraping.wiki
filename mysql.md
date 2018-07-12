@@ -10,3 +10,6 @@ pythonでmysqlをつかうには2つのパッケージが必要になる。
 apt-cache search 探したいパッケージ名
 ```
 で検索するのがよい
+
+##  Can't connect to local MySQL server through socket エラー
+コンテナを再起動すればおｋ
