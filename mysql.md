@@ -32,7 +32,7 @@ docker run --name mysql -e MYSQL_ROOT_PASSWORD=mysql -d -p 3306:3306 mysql:5.7
 
 ## 外部クライアントとmysqlコンテナ接続方法
 ### mysqlコンテナ設定
-立てたばかりのmysqlに対して、外部クライアントのIPアドレスを登録する。 参考[URL](http://linuxserver.jp/%E3%82%B5%E3%83%BC%E3%83%90%E6%A7%8B%E7%AF%89/db/mysql/%E5%A4%96%E9%83%A8%E6%8E%A5%E7%B6%9A%E8%A8%B1%E5%8F%AF%E8%A8%AD%E5%AE%9A)
+立てたばかりのmysqlに対して、外部クライアントのIPアドレスを登録する。 参考[URL](http://linuxserver.jp/%E3%82%B5%E3%83%BC%E3%83%90%E6%A7%8B%E7%AF%89/db/mysql/%E5%A4%96%E9%83%A8%E6%8E%A5%E7%B6%9A%E8%A8%B1%E5%8F%AF%E8%A8%AD%E5%AE%9A)  [URLその②](https://qiita.com/ritukiii/items/afdc91e68d0cf3e0f383)
 
 ```
 USE mysql;
