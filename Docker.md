@@ -28,7 +28,7 @@ VirtualBox上から：設定→共有フォルダー→新規作成→共有さ�
 ```
 #コンテナを作成する前に、Dockerfileがあるディレクトリに移動する
 
-docker run --name コンテナ名 -t -i -v /共有ディレクトリ名:マウントさせたいパス イメージ名 /bin/bash
+docker run --name コンテナ名 -it -v /共有ディレクトリ名:マウントさせたいパス イメージ名 /bin/bash
 
 ```
 
