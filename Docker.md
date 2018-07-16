@@ -1,8 +1,8 @@
 # Docker内でPythonを動かすための環境構築
 
 ##  Step1 、[DokcerHub](https://hub.docker.com/) から 公式のpythonイメージファイルをダウンロード
-イメージファイルをダウンロードするためである。
-
+イメージファイルをダウンロードするためである。  
+ちなみにこのイメージファイルは**debian**をもとに作られている。
 ```bash
 docker pull python:3.6
 ```
