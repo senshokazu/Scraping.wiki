@@ -1,4 +1,5 @@
-# pythonでmysql使用方法  
+# mysql
+## pythonでmysql使用方法
 以下の２つのパッケージをダウンロードする。
 ```
 #apt-get install -y mysql-server default-libmysqlclient-dev
@@ -52,3 +53,8 @@ docker run --name コンテナ名 --link mysql：mysql -it -d イメージ名
 mysql -h エイリアス名(mysql) -uroot -p
 ```
 
+# mongodb
+##debianでのインストール
+```
+apt-get update && apt-get install mongodb
+```
